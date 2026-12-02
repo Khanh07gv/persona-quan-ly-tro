@@ -79,15 +79,46 @@ const Home = () => {
   return (
     <>
       <section className="home-hero">
-        <h1>Tìm phòng trọ phù hợp với bạn</h1>
-        <p>Xem các phòng còn trống, giá rõ ràng, liên hệ chủ trọ nhanh chóng.</p>
-        <a href="#rooms" className="home-hero__cta">
-          Xem phòng trống
-        </a>
+        <div className="home-hero__inner">
+          <div className="home-hero__copy">
+            <p className="home-hero__eyebrow">
+              <span aria-hidden="true" />
+              Chỗ ở phù hợp · Khởi đầu mới
+            </p>
+            <h1>
+              Tìm nơi ở.
+              <br />
+              <span>Bắt đầu mới.</span>
+            </h1>
+            <p className="home-hero__description">
+              Khám phá phòng trọ còn trống, thông tin rõ ràng và kết nối với chủ trọ
+              chỉ trong vài bước.
+            </p>
+            <a href="#rooms" className="home-hero__cta">
+              Khám phá phòng <span aria-hidden="true">↘</span>
+            </a>
+          </div>
+
+          <div className="home-hero__art" aria-hidden="true">
+            <div className="home-hero__art-frame">
+              <span className="home-hero__art-word">Ở</span>
+              <span className="home-hero__art-stamp">CHƯƠNG MỚI<br />BẮT ĐẦU TỪ ĐÂY</span>
+              <span className="home-hero__art-number">01</span>
+            </div>
+          </div>
+
+          <p className="home-hero__index" aria-hidden="true">ROOM FINDER / 01—03</p>
+        </div>
       </section>
 
       <section id="rooms" ref={roomsSectionRef} className="home-rooms">
-        <h2>Phòng còn trống</h2>
+        <div className="home-rooms__heading">
+          <div>
+            <p className="home-rooms__eyebrow">BƯỚC 01 / KHÁM PHÁ</p>
+            <h2>Phòng trống dành cho bạn</h2>
+          </div>
+          <p>Chọn một nơi khiến bạn thấy mình thuộc về.</p>
+        </div>
 
         <PublicRoomFilters
           values={filters}

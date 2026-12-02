@@ -88,7 +88,7 @@ export default function OwnerDashboard() {
   const expiringContracts = stats?.expiringContracts ?? [];
 
   return (
-    <section className="owner-page" aria-labelledby="owner-dashboard-title">
+    <section className="owner-page owner-page--dashboard" aria-labelledby="owner-dashboard-title">
       <header className="owner-page-header">
         <div>
           <h1 id="owner-dashboard-title" className="owner-page-title">
@@ -137,6 +137,20 @@ export default function OwnerDashboard() {
           </button>
         </div>
       </header>
+
+      <div className="owner-dashboard-banner">
+        <div className="owner-dashboard-banner__copy">
+          <p>CONTROL DESK <span>/ 01</span></p>
+          <h2>Mọi thứ trong tầm mắt.</h2>
+          <span>Theo dõi vận hành, giữ nhịp cho từng căn phòng.</span>
+        </div>
+        <div className="owner-dashboard-art" aria-hidden="true">
+          <span className="owner-dashboard-art__roof" />
+          <span className="owner-dashboard-art__building" />
+          <span className="owner-dashboard-art__window" />
+          <span className="owner-dashboard-art__label">BH / 13</span>
+        </div>
+      </div>
 
       {error && (
         <div className="owner-alert owner-alert-error" role="alert">

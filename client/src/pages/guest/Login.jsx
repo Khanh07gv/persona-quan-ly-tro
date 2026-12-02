@@ -51,9 +51,26 @@ export default function Login() {
 
   return (
     <div className="auth-page">
+      <section className="auth-promo" aria-labelledby="auth-promo-title">
+        <p className="auth-promo__eyebrow">BOARDING HOUSE <span> / 01</span></p>
+        <h2 id="auth-promo-title">
+          Chỗ ở tốt.
+          <br />
+          <span>Khởi đầu mới.</span>
+        </h2>
+        <p className="auth-promo__description">
+          Không gian phù hợp giúp mỗi ngày bắt đầu nhẹ nhàng hơn.
+        </p>
+        <div className="auth-promo__graphic" aria-hidden="true">
+          <span className="auth-promo__graphic-word">STAY</span>
+          <span className="auth-promo__graphic-number">13</span>
+        </div>
+        <p className="auth-promo__footnote">TÌM PHÒNG <span>·</span> Ở AN TÂM <span>·</span> SỐNG TỐT</p>
+      </section>
+
       <div className="auth-card">
         <div className="auth-header">
-          <div className="auth-icon">⌂</div>
+          <div className="auth-icon" aria-hidden="true">B</div>
           <h1>Chào mừng trở lại</h1>
           <p>Đăng nhập hệ thống quản lý nhà trọ</p>
         </div>

@@ -15,7 +15,14 @@ const TenantDashboard = () => {
       className="tenant-page"
       aria-labelledby="tenant-dashboard-title"
     >
-      <h1 id="tenant-dashboard-title">Tổng quan</h1>
+      <div className="tenant-dashboard-banner">
+        <div>
+          <p className="tenant-dashboard-banner__eyebrow">MY SPACE <span>/ 02</span></p>
+          <h1 id="tenant-dashboard-title">Chào mừng về nhà.</h1>
+          <p>Thông tin thuê nhà và những việc cần làm, ở ngay đây.</p>
+        </div>
+        <span className="tenant-dashboard-banner__mark" aria-hidden="true">Ở</span>
+      </div>
 
       <PageState
         loading={loading}

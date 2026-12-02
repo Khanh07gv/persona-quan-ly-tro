@@ -90,9 +90,26 @@ export default function Register() {
 
   return (
     <div className="auth-page">
+      <section className="auth-promo" aria-labelledby="auth-promo-title">
+        <p className="auth-promo__eyebrow">BOARDING HOUSE <span> / 02</span></p>
+        <h2 id="auth-promo-title">
+          Cánh cửa mới.
+          <br />
+          <span>Chuyện của bạn.</span>
+        </h2>
+        <p className="auth-promo__description">
+          Tạo tài khoản để lưu hành trình tìm phòng và gửi yêu cầu thuê dễ dàng.
+        </p>
+        <div className="auth-promo__graphic" aria-hidden="true">
+          <span className="auth-promo__graphic-word">NEXT</span>
+          <span className="auth-promo__graphic-number">13</span>
+        </div>
+        <p className="auth-promo__footnote">TÌM PHÒNG <span>·</span> Ở AN TÂM <span>·</span> SỐNG TỐT</p>
+      </section>
+
       <div className="auth-card">
         <div className="auth-header">
-          <div className="auth-icon">⌂</div>
+          <div className="auth-icon" aria-hidden="true">B</div>
           <h1>Đăng ký tài khoản</h1>
           <p>Tạo tài khoản người thuê trọ</p>
         </div>

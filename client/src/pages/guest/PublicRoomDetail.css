@@ -191,3 +191,79 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.guest-layout .room-detail-page {
+  max-width: 1280px;
+  padding: clamp(24px, 5vw, 56px) clamp(18px, 3vw, 34px);
+}
+
+.guest-layout .room-detail-page__back {
+  margin-bottom: 20px;
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.guest-layout .room-detail-page__layout {
+  gap: clamp(20px, 4vw, 44px);
+}
+
+.guest-layout .room-gallery__main,
+.guest-layout .room-gallery__placeholder {
+  border: 0;
+  border-bottom: 5px solid var(--color-primary);
+  border-radius: 0;
+  box-shadow: 6px 6px 0 var(--color-border);
+}
+
+.guest-layout .room-gallery__placeholder {
+  background:
+    radial-gradient(circle, rgba(20, 17, 17, 0.12) 1px, transparent 1.5px) 0 0 / 8px 8px,
+    var(--color-muted-bg);
+}
+
+.guest-layout .room-gallery__thumbs button {
+  border-radius: 0;
+}
+
+.guest-layout .room-gallery__thumbs button[aria-pressed="true"] {
+  border-color: var(--color-primary);
+}
+
+.guest-layout .room-gallery__thumbs img {
+  border-radius: 0;
+}
+
+.guest-layout .room-detail__info,
+.guest-layout .contact-form {
+  padding: clamp(20px, 3vw, 30px);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 5px solid var(--color-primary);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--color-border);
+}
+
+.guest-layout .room-detail__info h1,
+.guest-layout .contact-form h2 {
+  font-family: Impact, "Arial Black", Arial, sans-serif;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.guest-layout .room-detail__price {
+  color: var(--color-primary);
+}
+
+.guest-layout .room-detail__specs div {
+  background: var(--color-muted-bg);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 0;
+}
+
+.guest-layout .contact-form button[type="submit"],
+.guest-layout .contact-form .room-card__link {
+  border-radius: 0;
+}

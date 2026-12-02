@@ -2,6 +2,7 @@ import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { logout } from "../store/authSlice";
 import "../styles/layout.css";
+import "../styles/dashboard-theme.css";
 import ThemeToggle from "../components/common/ThemeToggle";
 
 const menu = [
@@ -25,18 +26,27 @@ export default function TenantLayout() {
   };
 
   return (
-    <div className="dashboard-layout">
+    <div className="dashboard-layout tenant-layout">
       <header className="app-header">
-        <span className="brand">Boarding House - Tenant</span>
+        <NavLink to="/tenant" end className="dashboard-brand">
+          <span className="dashboard-brand__mark" aria-hidden="true">BH</span>
+          <span className="dashboard-brand__name">
+            BOARDING HOUSE
+            <small>TENANT / MY SPACE</small>
+          </span>
+        </NavLink>
 
-        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+        <div className="dashboard-header__actions">
           <ThemeToggle />
-          <button onClick={handleLogout}>Đăng xuất</button>
+          <button className="dashboard-logout" onClick={handleLogout}>
+            Đăng xuất <span aria-hidden="true">↗</span>
+          </button>
         </div>
       </header>
 
       <div className="dashboard-body">
         <aside className="sidebar">
+          <p className="sidebar-kicker">SPACE / 02</p>
           <h3>NGƯỜI THUÊ TRỌ</h3>
 
           {menu.map((item) => (
